@@ -10,8 +10,6 @@ While the core DX9 upgrade is functional, it originated from a separate developm
 
 ### **Credits & Copyright**
 
-**Ownership & Contributions** All rights to the engine upgrades and source modifications belong to **[SatisfyTeam](https://satisfy.live/)**, **Mothannkh**, and the private benefactors who funded the project’s development but chose to remain anonymous.
-
 **Terms of Use** This source is provided to the community for development purposes. While we encourage innovation, we ask that users respect the work put in by the team and the contributors who made this progress possible.
 
 ### CURRENT SOURCE SPECIFICATIONS
@@ -76,7 +74,3 @@ While the core DX9 upgrade is functional, it originated from a separate developm
 -   Balanced Vanilla LUA setup
     
 -   Simplified file structure with intuitive variable and function names
-    
--   Modular design for easy code migration (copy/paste friendly)
-vs config file 
-**[Here](https://drive.google.com/file/d/1GR8GdSNe-UocUNpkvChoHBaqZJaTcuuS/view)**
